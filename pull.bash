@@ -1,6 +1,7 @@
 #!/bin/bash
 
-WORKSPACE_ROOT="$(pwd)"
+WORKSPACE_ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+cd "$WORKSPACE_ROOT" || exit 1
 
 update_repo() {
     local REPO="$1"
@@ -43,7 +44,7 @@ echo "========================================"
 update_repo "$WORKSPACE_ROOT"
 
 # Update submodules
-update_repo "$WORKSPACE_ROOT/implementations/minecraft/AlienCraft"
+update_repo "$WORKSPACE_ROOT/implementations/minecraft/BioCraft"
 update_repo "$WORKSPACE_ROOT/implementations/python/python-package"
 
 echo ""

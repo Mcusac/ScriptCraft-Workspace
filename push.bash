@@ -1,4 +1,4 @@
-2#!/bin/bash
+#!/bin/bash
 
 WORKSPACE_ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 cd "$WORKSPACE_ROOT" || exit 1
@@ -57,7 +57,7 @@ echo "Workspace: $WORKSPACE_ROOT"
 echo "Started: $(date)"
 echo "========================================"
 
-push_repo "$WORKSPACE_ROOT/implementations/minecraft/AlienCraft"
+push_repo "$WORKSPACE_ROOT/implementations/minecraft/BioCraft"
 push_repo "$WORKSPACE_ROOT/implementations/python/python-package"
 
 # Push workspace last so updated submodule SHAs are captured
